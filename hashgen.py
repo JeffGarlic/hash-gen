@@ -10,7 +10,7 @@ LEVELS = {
  
 def random_password(length, charset): 
     return ''.join(random.choices(charset, k=length))
-
+ 
 def generate_hash_file(level, count=10, filename="hashes.txt"):
     length, charset = LEVELS[level]
     passwords = []
