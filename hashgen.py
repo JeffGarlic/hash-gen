@@ -1,6 +1,6 @@
 import hashlib
 import random
-import string 
+import string  
   
 LEVELS = { 
     "easy":   (6,  string.digits),  
